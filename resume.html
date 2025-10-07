@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - Rica Mae G. Madrona</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background: #fafafa;
+      color: #333;
+    }
+
+    /* === Top Navigation === */
+    .top-nav {
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-menu {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      border-bottom: 3px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    .nav-menu a:hover {
+      background: #fde8f3;
+      border-bottom-color: #e08eb3;
+      color: #e08eb3;
+    }
+
+    .nav-menu a.active {
+      color: #e08eb3;
+      border-bottom-color: #e08eb3;
+    }
+
+    /* === Profile Section === */
+    .profile-section {
+      display: flex;
+      gap: 30px;
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      align-items: center;
+    }
+
+    .profile-image img {
+      width: 260px;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #ddd;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .profile-info {
+      flex: 1;
+      padding: 10px;
+    }
+
+    .profile-info h2 {
+      color: #222;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .info-item {
+      margin: 8px 0;
+      font-size: 1.05em;
+    }
+
+    .info-label {
+      font-weight: bold;
+      color: #555;
+      display: inline-block;
+      width: 100px;
+    }
+
+    .description {
+      margin-top: 20px;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    /* === Section Styling === */
+    .content-section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .content-section h2 {
+      font-size: 1.8em;
+      color: #222;
+      margin-bottom: 20px;
+      border-left: 4px solid #e08eb3;
+      padding-left: 10px;
+    }
+
+    /* === Resume Cards === */
+    .resume-item, .skill-category {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      border-left: 4px solid #e08eb3;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      margin-bottom: 30px;
+    }
+
+    .resume-item:hover, .skill-category:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    /* === Skills Grid === */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    /* === Custom Bullet List === */
+    .custom-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .custom-list li {
+      margin: 10px 0;
+      padding-left: 25px;
+      position: relative;
+      color: #555;
+    }
+
+    .custom-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #e08eb3;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    @media (max-width: 768px) {
+      .profile-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-image img {
+        height: 220px;
+        width: 220px;
+      }
+
+      .info-label {
+        width: auto;
+        display: block;
+        margin-bottom: 3px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- === Sticky Top Navigation === -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- === Profile Section === -->
+  <section class="profile-section">
+    <div class="profile-image">
+      <!-- ✅ make sure the image file is in the same folder as this HTML file -->
+      <img src="ac995121-67fd-49d8-9c80-5bce7ee94ac4.jpg" alt="Rica Mae G. Madrona">
+    </div>
+
+    <div class="profile-info">
+      <h2>Rica Mae G. Madrona</h2>
+      <div class="info-item"><span class="info-label">Age:</span> 22</div>
+      <div class="info-item"><span class="info-label">Address:</span> Lajong, Bulan, Sorsogon</div>
+      <div class="info-item"><span class="info-label">Email:</span> ricamegueta2@gmail.com</div>
+      <div class="description">
+        <strong>About Me:</strong><br>
+        Passionate about technology and digital transformation, I am an Information Systems student
+        who enjoys designing smart, data-driven systems that improve productivity and user experience.
+      </div>
+    </div>
+  </section>
+
+  <!-- === Education Section === -->
+  <section class="content-section">
+    <h2>Education</h2>
+    <div class="resume-item">
+      <h3>Bachelor of Science in Information Systems</h3>
+      <p><strong>Sorsogon State University - Bulan Campus</strong> | 2025 - Present</p>
+      <p>Currently pursuing a degree in Information Systems, focusing on system analysis, software development, and utilizing technology to enhance business processes and digital transformation.</p>
+    </div>
+  </section>
+
+  <!-- === Skills Section === -->
+  <section class="content-section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h4>Technical Skills</h4>
+        <ul class="custom-list">
+          <li>HTML / CSS</li>
+          <li>OutSystems</li>
+          <li>LaTeX (Overleaf)</li>
+          <li>Figma (UI/UX Design)</li>
+        </ul>
+      </div>
+
+      <div class="skill-category">
+        <h4>Soft Skills</h4>
+        <ul class="custom-list">
+          <li>Collaboration and Teamwork</li>
+          <li>Effective Time Management</li>
+          <li>Strong Communication Skills</li>
+          <li>Adaptability and Flexibility</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
